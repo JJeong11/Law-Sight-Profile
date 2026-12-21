@@ -1,0 +1,33 @@
+# Web Framework
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+
+# LLM
+openai
+
+# Retrieval - BM25
+rank-bm25
+
+# Retrieval - Vector DB
+chromadb
+
+# Embedding - KoSBERT
+sentence-transformers
+torch
+transformers
+
+# DB
+psycopg2-binary
+
+# Google OAuth2 + JWT
+httpx
+python-jose[cryptography]
+
+# 형태소 분석기 (선택 — 없으면 공백 분리로 자동 fallback)
+# konlpy
+
+# Frontend
+streamlit==1.58.0

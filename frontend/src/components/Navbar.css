@@ -1,0 +1,95 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo {
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+}
+
+.navbar-logo-icon {
+  height: 32px;
+  width: auto;
+}
+
+.navbar-logo-text {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-top: 6px;
+}
+
+.navbar-logo-law {
+  color: #102844;
+}
+
+.navbar-logo-sight {
+  color: #c5a277;
+}
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li {
+  font-size: 15px;
+  color: #666666;
+  cursor: pointer;
+}
+
+.navbar-menu li.active {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.navbar-menu li:hover {
+  color: #1a1a1a;
+}
+
+.navbar-login {
+  padding: 10px 24px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar-login:hover {
+  background-color: #333333;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-user-name {
+  font-size: 14px;
+  color: #333333;
+}

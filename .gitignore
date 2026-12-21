@@ -1,0 +1,48 @@
+# 환경변수 / 시크릿
+c/backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 데이터 / 인덱스 (재빌드 가능)
+c/backend/app/data/
+lawsight_mvp.db
+
+# 로그
+*.log
+
+# 스크린샷 (임시)
+screenshot_*.png
+c/docs/screenshots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.pem
+node_modules/
+frontend/dist/
+frontend/.env
+**/.env
+
+*.zip
+*.sql
+py_files.txt
+py_files.txt
+
+# Claude Code 작업 문서 (로컬 전용)
+docs/superpowers/

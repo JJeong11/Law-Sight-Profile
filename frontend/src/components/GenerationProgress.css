@@ -1,0 +1,32 @@
+.gen-progress {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.gen-progress-track {
+  width: 100%;
+  max-width: 320px;
+  height: 4px;
+  margin: 0 auto;
+  background-color: #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.gen-progress-fill {
+  height: 100%;
+  background-color: #1a1a1a;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.gen-progress-label {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #666666;
+}
